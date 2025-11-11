@@ -1,4 +1,4 @@
-# Climate-Vulnerability -Analaysis
+# Climate Vulnerability and Socioeconomic Impact Across Global Regions
 global climate vulnerability research
 
 Final Project Proposal Outline
