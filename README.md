@@ -21,13 +21,15 @@ All required libraries can be installed using pip and the provided requirements.
 pip install -r requirements.txt
 
 
+
 The key libraries installed include pandas, numpy, scikit-learn, and streamlit.
 # 3. Running the Project
 The project is executed in two critical phases: Training (to create the model components) and Running the App (to use the components).
 # Phase 1: Training and Saving the Model Components
-The Model-G4.py script must be run first. It handles data preprocessing, training, and saves the final model and tools necessary for the prediction app.
+The model.py script must be run first. It handles data preprocessing, training, and saves the final model and tools necessary for the prediction app.
 Action: Run the training script from your terminal:
-python Model-G4.py
+python run model.py
+Note: its already executed you can just run the streamlit Prediction_app.py
 
 
 # Output: Upon successful completion, the script will generate the following files in your directory:
