@@ -1,0 +1,189 @@
+Name,ISO3,vulnerability,Cluster,KMeans_Segment
+Afghanistan,AFG,0.587516178,1,High Vulnerability Cluster
+Albania,ALB,0.380184451,1,High Vulnerability Cluster
+Algeria,DZA,0.367352335,1,High Vulnerability Cluster
+Angola,AGO,0.506373424,1,High Vulnerability Cluster
+Antigua and Barbuda,ATG,0.467682283,0,Low Vulnerability Cluster
+Argentina,ARG,0.383358085,0,Low Vulnerability Cluster
+Armenia,ARM,0.357311529,0,Low Vulnerability Cluster
+Australia,AUS,0.315937238,0,Low Vulnerability Cluster
+Austria,AUT,0.295316569,0,Low Vulnerability Cluster
+Azerbaijan,AZE,0.404253805,1,High Vulnerability Cluster
+Bahamas,BHS,0.458425831,1,High Vulnerability Cluster
+Bahrain,BHR,0.435632072,0,Low Vulnerability Cluster
+Bangladesh,BGD,0.56838261,1,High Vulnerability Cluster
+Barbados,BRB,0.37096198,0,Low Vulnerability Cluster
+Belarus,BLR,0.323182586,0,Low Vulnerability Cluster
+Belgium,BEL,0.334702001,0,Low Vulnerability Cluster
+Belize,BLZ,0.46728427,1,High Vulnerability Cluster
+Benin,BEN,0.571316446,1,High Vulnerability Cluster
+Bhutan,BTN,0.515028633,1,High Vulnerability Cluster
+"Bolivia, Plurinational State of",BOL,0.450779731,1,High Vulnerability Cluster
+Bosnia and Herzegovina,BIH,0.346513954,1,High Vulnerability Cluster
+Botswana,BWA,0.432397932,1,High Vulnerability Cluster
+Brazil,BRA,0.368520164,1,High Vulnerability Cluster
+Brunei Darussalam,BRN,0.40403919,0,Low Vulnerability Cluster
+Bulgaria,BGR,0.354212116,0,Low Vulnerability Cluster
+Burkina Faso,BFA,0.520926376,1,High Vulnerability Cluster
+Burundi,BDI,0.553186563,1,High Vulnerability Cluster
+Cambodia,KHM,0.480602948,1,High Vulnerability Cluster
+Cameroon,CMR,0.485603879,1,High Vulnerability Cluster
+Canada,CAN,0.281583885,0,Low Vulnerability Cluster
+Cape Verde,CPV,0.420444996,1,High Vulnerability Cluster
+Central African Republic,CAF,0.578711096,1,High Vulnerability Cluster
+Chad,TCD,0.639626883,1,High Vulnerability Cluster
+Chile,CHL,0.332236492,0,Low Vulnerability Cluster
+China,CHN,0.381528009,0,Low Vulnerability Cluster
+Colombia,COL,0.405387731,1,High Vulnerability Cluster
+Comoros,COM,0.541041422,1,High Vulnerability Cluster
+Congo,COG,0.522447248,1,High Vulnerability Cluster
+"Congo, the Democratic Republic o",COD,0.560868774,1,High Vulnerability Cluster
+Costa Rica,CRI,0.376483069,0,Low Vulnerability Cluster
+Cote d'Ivoire,CIV,0.489171238,1,High Vulnerability Cluster
+Croatia,HRV,0.379827798,0,Low Vulnerability Cluster
+Cuba,CUB,0.440582258,1,High Vulnerability Cluster
+Cyprus,CYP,0.358536409,0,Low Vulnerability Cluster
+Czech Republic,CZE,0.263808554,0,Low Vulnerability Cluster
+Denmark,DNK,0.347435104,0,Low Vulnerability Cluster
+Djibouti,DJI,0.501747234,1,High Vulnerability Cluster
+Dominica,DMA,0.439077888,1,High Vulnerability Cluster
+Dominican Republic,DOM,0.432859946,1,High Vulnerability Cluster
+Ecuador,ECU,0.461330352,1,High Vulnerability Cluster
+Egypt,EGY,0.411320703,1,High Vulnerability Cluster
+El Salvador,SLV,0.425438253,1,High Vulnerability Cluster
+Equatorial Guinea,GNQ,0.410022341,1,High Vulnerability Cluster
+Eritrea,ERI,0.591529924,1,High Vulnerability Cluster
+Estonia,EST,0.334373595,0,Low Vulnerability Cluster
+Ethiopia,ETH,0.522363326,1,High Vulnerability Cluster
+Fiji,FJI,0.453172352,1,High Vulnerability Cluster
+Finland,FIN,0.280200401,0,Low Vulnerability Cluster
+France,FRA,0.304166283,0,Low Vulnerability Cluster
+Gabon,GAB,0.436301651,1,High Vulnerability Cluster
+Gambia,GMB,0.523533496,1,High Vulnerability Cluster
+Georgia,GEO,0.394291545,0,Low Vulnerability Cluster
+Germany,DEU,0.301488836,0,Low Vulnerability Cluster
+Ghana,GHA,0.447677138,1,High Vulnerability Cluster
+Greece,GRC,0.336942727,0,Low Vulnerability Cluster
+Grenada,GRD,0.382845559,0,Low Vulnerability Cluster
+Guatemala,GTM,0.434283135,1,High Vulnerability Cluster
+Guinea,GIN,0.529128868,1,High Vulnerability Cluster
+Guinea-Bissau,GNB,0.612813055,1,High Vulnerability Cluster
+Guyana,GUY,0.429963119,1,High Vulnerability Cluster
+Haiti,HTI,0.509488409,1,High Vulnerability Cluster
+Honduras,HND,0.445033866,1,High Vulnerability Cluster
+Hungary,HUN,0.353221511,0,Low Vulnerability Cluster
+Iceland,ISL,0.322260848,0,Low Vulnerability Cluster
+India,IND,0.484597321,1,High Vulnerability Cluster
+Indonesia,IDN,0.430482357,1,High Vulnerability Cluster
+"Iran, Islamic Republic of",IRN,0.376243477,1,High Vulnerability Cluster
+Iraq,IRQ,0.436014273,1,High Vulnerability Cluster
+Ireland,IRL,0.315577264,0,Low Vulnerability Cluster
+Israel,ISR,0.2893659,0,Low Vulnerability Cluster
+Italy,ITA,0.34188685,0,Low Vulnerability Cluster
+Jamaica,JAM,0.421939152,1,High Vulnerability Cluster
+Japan,JPN,0.368956664,0,Low Vulnerability Cluster
+Jordan,JOR,0.366333558,1,High Vulnerability Cluster
+Kazakhstan,KAZ,0.315840402,0,Low Vulnerability Cluster
+Kenya,KEN,0.500482899,1,High Vulnerability Cluster
+Kiribati,KIR,0.55698029,1,High Vulnerability Cluster
+"Korea, Democratic People's Repub",PRK,0.460326605,1,High Vulnerability Cluster
+"Korea, Republic of",KOR,0.356886165,0,Low Vulnerability Cluster
+Kuwait,KWT,0.361609585,0,Low Vulnerability Cluster
+Kyrgyzstan,KGZ,0.310588589,1,High Vulnerability Cluster
+Lao People's Democratic Republic,LAO,0.485779678,1,High Vulnerability Cluster
+Latvia,LVA,0.359746054,0,Low Vulnerability Cluster
+Lebanon,LBN,0.399068686,1,High Vulnerability Cluster
+Lesotho,LSO,0.47206604,1,High Vulnerability Cluster
+Liberia,LBR,0.537843879,1,High Vulnerability Cluster
+Libyan Arab Jamahiriya,LBY,0.415618942,1,High Vulnerability Cluster
+Lithuania,LTU,0.359642639,0,Low Vulnerability Cluster
+Luxembourg,LUX,0.31132701,0,Low Vulnerability Cluster
+Macedonia,MKD,0.372276058,1,High Vulnerability Cluster
+Madagascar,MDG,0.557511935,1,High Vulnerability Cluster
+Malawi,MWI,0.549017492,1,High Vulnerability Cluster
+Malaysia,MYS,0.366926701,1,High Vulnerability Cluster
+Maldives,MDV,0.550394839,1,High Vulnerability Cluster
+Mali,MLI,0.575536511,1,High Vulnerability Cluster
+Malta,MLT,0.31971901,0,Low Vulnerability Cluster
+Marshall Islands,MHL,0.589896676,1,High Vulnerability Cluster
+Mauritania,MRT,0.578337693,1,High Vulnerability Cluster
+Mauritius,MUS,0.4118614,0,Low Vulnerability Cluster
+Mexico,MEX,0.386509692,1,High Vulnerability Cluster
+"Micronesia, Federated States of",FSM,0.621189255,1,High Vulnerability Cluster
+"Moldova, Republic of",MDA,0.393818146,1,High Vulnerability Cluster
+Mongolia,MNG,0.365310366,1,High Vulnerability Cluster
+Montenegro,MNE,0.363229797,0,Low Vulnerability Cluster
+Morocco,MAR,0.368260848,1,High Vulnerability Cluster
+Mozambique,MOZ,0.493088995,1,High Vulnerability Cluster
+Myanmar,MMR,0.514340557,1,High Vulnerability Cluster
+Namibia,NAM,0.454056126,1,High Vulnerability Cluster
+Nauru,NRU,0.509133496,1,High Vulnerability Cluster
+Nepal,NPL,0.490027729,1,High Vulnerability Cluster
+Netherlands,NLD,0.353879572,0,Low Vulnerability Cluster
+New Zealand,NZL,0.304262216,0,Low Vulnerability Cluster
+Nicaragua,NIC,0.445563118,1,High Vulnerability Cluster
+Niger,NER,0.632980521,1,High Vulnerability Cluster
+Nigeria,NGA,0.481084977,1,High Vulnerability Cluster
+Norway,NOR,0.255614719,0,Low Vulnerability Cluster
+Oman,OMN,0.420216954,0,Low Vulnerability Cluster
+Pakistan,PAK,0.515133466,1,High Vulnerability Cluster
+Palau,PLW,0.512616259,1,High Vulnerability Cluster
+Panama,PAN,0.406459591,1,High Vulnerability Cluster
+Papua New Guinea,PNG,0.549570184,1,High Vulnerability Cluster
+Paraguay,PRY,0.372450628,1,High Vulnerability Cluster
+Peru,PER,0.409139536,1,High Vulnerability Cluster
+Philippines,PHL,0.443831297,1,High Vulnerability Cluster
+Poland,POL,0.305653133,0,Low Vulnerability Cluster
+Portugal,PRT,0.318490171,0,Low Vulnerability Cluster
+Qatar,QAT,0.351294467,0,Low Vulnerability Cluster
+Romania,ROU,0.411779484,0,Low Vulnerability Cluster
+Russian Federation,RUS,0.323741141,1,High Vulnerability Cluster
+Rwanda,RWA,0.567278868,1,High Vulnerability Cluster
+Saint Kitts and Nevis,KNA,0.4327739372620321,0,Low Vulnerability Cluster
+Saint Lucia,LCA,0.375102916,1,High Vulnerability Cluster
+Saint Vincent and the Grenadines,VCT,0.431453491,1,High Vulnerability Cluster
+Samoa,WSM,0.513291207,1,High Vulnerability Cluster
+Sao Tome and Principe,STP,0.541800996,1,High Vulnerability Cluster
+Saudi Arabia,SAU,0.408246795,0,Low Vulnerability Cluster
+Senegal,SEN,0.534856001,1,High Vulnerability Cluster
+Serbia,SRB,0.421516262,0,Low Vulnerability Cluster
+Seychelles,SYC,0.444141276,0,Low Vulnerability Cluster
+Sierra Leone,SLE,0.597257263,1,High Vulnerability Cluster
+Singapore,SGP,0.388692488,0,Low Vulnerability Cluster
+Slovakia,SVK,0.360217082,0,Low Vulnerability Cluster
+Slovenia,SVN,0.314325595,0,Low Vulnerability Cluster
+Solomon Islands,SLB,0.629252696,1,High Vulnerability Cluster
+Somalia,SOM,0.610504401,1,High Vulnerability Cluster
+South Africa,ZAF,0.39464775,1,High Vulnerability Cluster
+Spain,ESP,0.304735938,0,Low Vulnerability Cluster
+Sri Lanka,LKA,0.474665404,1,High Vulnerability Cluster
+Sudan,SDN,0.611921181,1,High Vulnerability Cluster
+Suriname,SUR,0.403676139,1,High Vulnerability Cluster
+Swaziland,SWZ,0.447638389,1,High Vulnerability Cluster
+Sweden,SWE,0.317048368,0,Low Vulnerability Cluster
+Switzerland,CHE,0.251258452,0,Low Vulnerability Cluster
+Syrian Arab Republic,SYR,0.486357762,1,High Vulnerability Cluster
+Tajikistan,TJK,0.356071513,1,High Vulnerability Cluster
+"Tanzania, United Republic of",TZA,0.516026748,1,High Vulnerability Cluster
+Thailand,THA,0.434860553,1,High Vulnerability Cluster
+Timor-Leste,TLS,0.538067794,1,High Vulnerability Cluster
+Togo,TGO,0.502923894,1,High Vulnerability Cluster
+Tonga,TON,0.606592737,1,High Vulnerability Cluster
+Trinidad and Tobago,TTO,0.371248722,1,High Vulnerability Cluster
+Tunisia,TUN,0.379160533,1,High Vulnerability Cluster
+Turkey,TUR,0.374649347,0,Low Vulnerability Cluster
+Turkmenistan,TKM,0.371852433,1,High Vulnerability Cluster
+Tuvalu,TUV,0.576255344,1,High Vulnerability Cluster
+Uganda,UGA,0.535603099,1,High Vulnerability Cluster
+Ukraine,UKR,0.365102651,1,High Vulnerability Cluster
+United Arab Emirates,ARE,0.382862725,0,Low Vulnerability Cluster
+United Kingdom,GBR,0.288055599,0,Low Vulnerability Cluster
+United States,USA,0.312019243,0,Low Vulnerability Cluster
+Uruguay,URY,0.374668977,0,Low Vulnerability Cluster
+Uzbekistan,UZB,0.358858276,1,High Vulnerability Cluster
+Vanuatu,VUT,0.563053414,1,High Vulnerability Cluster
+"Venezuela, Bolivarian Republic o",VEN,0.373138028,1,High Vulnerability Cluster
+Viet Nam,VNM,0.467810376,1,High Vulnerability Cluster
+Yemen,YEM,0.534145477,1,High Vulnerability Cluster
+Zambia,ZMB,0.48458165,1,High Vulnerability Cluster
+Zimbabwe,ZWE,0.498238874,1,High Vulnerability Cluster
